@@ -351,7 +351,7 @@ const hackathonsData = [
     images: [equilux1, equilux2, equilux3, equilux4],
     title: "Equilux",
     event: "Midnight Buildathon",
-    award: "Wave 1",
+    award: "Wave 1 & 2",
     description:
       "Pay-transparency reporting that employees can verify, built on Midnight. The EU Pay Transparency Directive makes gender pay gap reports mandatory from June 2027, but today they are self-declared. Equilux lets a company prove its published gap was computed from its complete payroll, co-signed by its own employees, without any individual salary being revealed to the public, colleagues, the regulator or Equilux. A Compact zero-knowledge circuit rejects omitted, invented or duplicate records and verifies the mean gap without in-circuit division, and each worker gets a private inclusion receipt. Proven end to end on a local Midnight network with real ZK proofs.",
     tech: ["Midnight", "Compact", "Zero-Knowledge", "TypeScript", "React"],
