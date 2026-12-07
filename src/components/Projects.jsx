@@ -337,8 +337,8 @@ const hackathonsData = [
   {
     images: [earmark1, earmark2, earmark3, earmark4],
     title: "Earmark",
-    event: "Celo Agents at Work",
-    award: "Best Stablecoin Adoption",
+    event: "Celo Agents at Work · Open Corridors",
+    award: "Best Stablecoin Adoption · Open Corridors",
     description:
       "A group chat collects money for one bill, and the money can only go to the wallet the group locked in. Earmark is a Telegram agent on Celo: someone names the bill, the amount and the payee's wallet, which is locked at creation and can never be changed. Everyone pays their share from their own wallet, and each payment goes straight from the payer to the locked destination in a single transaction, so the contract never holds a balance and there is no treasurer to trust. The bot tracks who has paid and nudges the rest. Supports 25 Celo stablecoins, x402 payments from other agents, fee abstraction and ERC-8004 agent identity. Live on Celo mainnet.",
     tech: ["Solidity", "Celo", "Telegram Bot", "x402", "ERC-8004", "React"],
