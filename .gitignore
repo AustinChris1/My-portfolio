@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private application documents (kept local, not published)
+documents/Austin-Chris-Iwu-Statement-*
+documents/Agrosense360Publication.pdf

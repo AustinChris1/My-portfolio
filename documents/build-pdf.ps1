@@ -23,11 +23,15 @@ $jobs = @(
   @{ in = "Austin-Chris-Iwu-Resume.html"; out = "Austin-Chris-Iwu-Resume.pdf" },
   @{ in = "Austin-Chris-Iwu-CV.html";     out = "Austin-Chris-Iwu-CV.pdf" },
   @{ in = "Austin-Chris-Iwu-Research-Statement.html"; out = "Austin-Chris-Iwu-Research-Statement.pdf" },
-  @{ in = "Austin-Chris-Iwu-Oil-Gas-CV.html"; out = "Austin-Chris-Iwu-Oil-Gas-CV.pdf" }
+  @{ in = "Austin-Chris-Iwu-Oil-Gas-CV.html"; out = "Austin-Chris-Iwu-Oil-Gas-CV.pdf" },
+  @{ in = "Austin-Chris-Iwu-Statement-Rayhana.html"; out = "Austin-Chris-Iwu-Statement-Rayhana.pdf" },
+  @{ in = "Austin-Chris-Iwu-Statement-Khoshdel.html"; out = "Austin-Chris-Iwu-Statement-Khoshdel.pdf" },
+  @{ in = "Austin-Chris-Iwu-Statement-Goel.html"; out = "Austin-Chris-Iwu-Statement-Goel.pdf" }
 )
 
 foreach ($j in $jobs) {
   $inHtml = Join-Path $docs $j.in
+  if (-not (Test-Path $inHtml)) { Write-Host "Skipping $($j.in) (not found)"; continue }
   $outPdf = Join-Path $docs $j.out
   $tmpPdf = Join-Path $env:TEMP ("aciwu-" + [Guid]::NewGuid().ToString("n") + ".pdf")
   $inUri  = ([Uri]$inHtml).AbsoluteUri
