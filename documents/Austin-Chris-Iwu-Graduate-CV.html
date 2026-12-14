@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Austin-Chris Iwu - CV (graduate application)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --ink:#14181f;
+    --text:#2b323c;
+    --muted:#5c6572;
+    --rule:#c5ccd6;
+    --paper:#fff;
+    --screen:#ebe6de;
+  }
+  html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{
+    margin:0;
+    background:var(--screen);
+    color:var(--text);
+    font-family:"Source Sans 3","Segoe UI","Helvetica Neue",Arial,sans-serif;
+    font-size:10.5pt;
+    line-height:1.38;
+  }
+  .actions{
+    position:fixed;
+    top:16px;
+    right:16px;
+    z-index:20;
+    display:flex;
+    gap:8px;
+  }
+  .actions a,.actions button{
+    border:1px solid var(--ink);
+    border-radius:3px;
+    padding:8px 12px;
+    background:var(--ink);
+    color:#fff;
+    font:600 11px/1 "Source Sans 3","Segoe UI",Arial,sans-serif;
+    letter-spacing:.04em;
+    text-decoration:none;
+    cursor:pointer;
+  }
+  .actions button{background:transparent;color:var(--ink)}
+  .page{
+    width:210mm;
+    min-height:297mm;
+    margin:22px auto;
+    padding:14.5mm 16mm 14mm;
+    background:var(--paper);
+    box-shadow:0 18px 50px rgba(20,24,31,.12);
+  }
+  header{padding-bottom:9px;margin-bottom:12px;position:relative}
+  header::after{
+    content:"";
+    display:block;
+    height:4px;
+    margin-top:9px;
+    border-top:1.7px solid var(--ink);
+    border-bottom:.45px solid var(--ink);
+  }
+  h1{
+    margin:0;
+    color:var(--ink);
+    font-family:"Source Serif 4",Georgia,"Times New Roman",serif;
+    font-size:23.5pt;
+    font-weight:700;
+    line-height:1;
+    letter-spacing:-.01em;
+  }
+  .headline{
+    margin-top:5px;
+    color:var(--ink);
+    font-size:10.6pt;
+    font-weight:600;
+  }
+  .contact{
+    margin-top:5px;
+    color:var(--muted);
+    font-size:9.15pt;
+  }
+  a{color:inherit;text-decoration:underline;text-decoration-thickness:.6px;text-underline-offset:2px}
+  .contact a{color:var(--muted);text-decoration:none}
+  .contact a:hover{color:var(--ink);text-decoration:underline}
+  section{margin-top:11px}
+  h2{
+    margin:0 0 6px;
+    padding-bottom:2px;
+    color:var(--ink);
+    border-bottom:.6px solid var(--ink);
+    font-size:8.6pt;
+    font-weight:700;
+    line-height:1.15;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+  }
+  p{margin:0 0 5px}
+  .item{margin-bottom:8px}
+  .item:last-child{margin-bottom:0}
+  .row{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    align-items:baseline;
+  }
+  .title{font-weight:700;color:var(--ink)}
+  .org{font-weight:600;color:var(--ink)}
+  .meta{
+    flex:none;
+    color:var(--muted);
+    font-size:9pt;
+    text-align:right;
+    white-space:nowrap;
+  }
+  .sub{
+    margin-top:1px;
+    color:var(--muted);
+    font-size:9.15pt;
+  }
+  ul{
+    margin:3px 0 0 15px;
+    padding:0;
+  }
+  li{margin:1.5px 0}
+  a{color:inherit}
+  .skills{display:grid;gap:2px}
+  .skill-row{
+    display:grid;
+    grid-template-columns:92px 1fr;
+    gap:10px;
+  }
+  .skill-key{color:var(--ink);font-weight:700}
+  .stack{color:var(--muted);font-style:italic}
+  .proj p{margin-top:1px}
+  @page{size:A4;margin:0}
+  @media print{
+    body{background:#fff}
+    .actions{display:none}
+    .page{margin:0;box-shadow:none;width:auto;min-height:auto;padding:14mm 16mm 14mm}
+    a{color:inherit}
+    section,.item{break-inside:avoid}
+  }
+  @media screen and (max-width:760px){
+    body{background:#fff}
+    .page{width:100%;min-height:auto;margin:0;padding:22px;box-shadow:none}
+    .actions{right:12px;top:12px}
+    .actions button{display:none}
+    .row{display:block}
+    .meta{text-align:left;margin-top:1px}
+    .skill-row{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="actions" aria-label="Document actions">
+  <a href="Austin-Chris-Iwu-Graduate-CV.pdf" download>Download PDF</a>
+  <button type="button" onclick="window.print()">Print</button>
+</div>
+
+<main class="page">
+  <header>
+    <h1>Austin-Chris Iwu</h1>
+    <div class="headline">B.Eng. Electrical and Electronics Engineering  ·  Prospective thesis-based M.Sc. student</div>
+    <div class="contact">
+      Port Harcourt, Nigeria  ·  Nigerian  ·  +234 806 243 9424<br />
+      <a href="mailto:austinchrisiwu@gmail.com">austinchrisiwu@gmail.com</a>
+      · <a href="https://austinchris.me">austinchris.me</a>
+      · <a href="https://github.com/AustinChris1">github.com/AustinChris1</a>
+      · <a href="https://linkedin.com/in/austinchris1">linkedin.com/in/austinchris1</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Research interests</h2>
+    <p>Embedded and edge AI on low-cost hardware; machine vision for agriculture; low-cost sensing and its calibration; how reliable a model stays when field data differ from its training data.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <div class="row">
+        <div>
+          <span class="title">B.Eng. Electrical and Electronics Engineering</span><br />
+          Federal University of Technology, Owerri (FUTO), Nigeria  ·  School of Electrical Systems Engineering Technology
+        </div>
+        <div class="meta">Aug 2021 – Oct 2025</div>
+      </div>
+      <div class="sub">Electronics and Computing option  ·  Second Class Honours (Upper Division)  ·  CGPA 4.09 / 5.00</div>
+      <p style="margin-top:4px"><span class="title">Final-year project:</span> AgroSense360 (see Research experience). Supervisor: Chika Anyalewechi.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publication</h2>
+    <p>C. Anyalewechi, <b>A.-C. C. Iwu</b>, K. C. Obidiegwu, O. C. Bankole, U. L. Ibeh, K. C. Okafor, K. Anoh, O. M. Longe, B. Adebisi, F. K. Opara, G. N. Ezeh.
+    <span class="title">AgroSense360, a low-cost rover-based IoT and deep learning prototype for crop disease screening and multilingual advisory in smallholder farming.</span>
+    <i>Scientific Reports</i>, 2026 (published online 7 Dec 2026). <a href="https://doi.org/10.1038/s41598-026-82802-1">doi.org/10.1038/s41598-026-82802-1</a></p>
+    <p class="sub">Code, firmware and dataset manifest: <a href="https://github.com/AustinChris1/Agrosense360">github.com/AustinChris1/Agrosense360</a>, archived at <a href="https://doi.org/10.5281/zenodo.23485298">doi.org/10.5281/zenodo.23485298</a>.</p>
+  </section>
+
+  <section>
+    <h2>Research experience</h2>
+    <div class="item">
+      <div class="row">
+        <div><span class="title">AgroSense360: crop disease screening rover</span>  ·  <span class="org">Undergraduate research project, FUTO</span></div>
+        <div class="meta">2025 – 2026</div>
+      </div>
+      <p>I designed and built the whole system, from the circuit to the published evaluation.</p>
+      <ul>
+        <li>Built a four-wheel-drive ESP32 rover (about US$240 in parts) with an ESP32-CAM, four ultrasonic sensors for finite-state obstacle avoidance, and a soil-moisture sensor whose readings went to Firebase over Wi-Fi.</li>
+        <li>Assembled a 35-class, 72,536-image dataset from five public sources, with duplicate removal and a group-aware split. Fine-tuned EfficientNetB0 to 85.5% test accuracy (macro-F1 0.886) and compared it with MobileNetV3-Large, ResNet50 and ConvNeXt-Tiny (best, 90.4%).</li>
+        <li>Calibrated confidence with temperature scaling (expected calibration error 0.105 to 0.012) and set an abstention threshold, so uncertain predictions withhold treatment advice.</li>
+        <li>Built the Flask inference server, a React dashboard, and Telegram alerts with advice in eight languages.</li>
+        <li>Reported the limits plainly: no labelled field images, uncalibrated soil sensing, and no offline testing. These are the starting points of my proposed graduate research.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other engineering projects</h2>
+    <div class="item proj">
+      <p><span class="title">Remote temperature monitoring and lighting control</span>  ·  <span class="stack">ESP32, Firebase</span>. An ESP32 reports room temperature to a web page with live graphs and switches the lights on command from it.</p>
+    </div>
+    <div class="item proj">
+      <p><span class="title">RFID and camera attendance system</span>  ·  <span class="stack">ESP32-CAM, RFID, Firebase</span>. Logs each person in by RFID card and camera, with live presence and reports on a dashboard.</p>
+    </div>
+    <div class="item proj">
+      <p><span class="title">Atelier Fit</span>  ·  <span class="stack">MediaPipe, React</span>. Estimates a full set of sewing measurements from two photos and the person's height.</p>
+    </div>
+    <div class="item proj">
+      <p><span class="title">Door access control</span>  ·  <span class="stack">ESP32, Proteus</span>. Designed the credential check and lock control and tested it in simulation before building hardware.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Work experience</h2>
+    <div class="item">
+      <div class="row">
+        <div><span class="title">Corps member</span>  ·  <span class="org">National Youth Service Corps (NYSC)</span></div>
+        <div class="meta">2026 – 2027</div>
+      </div>
+      <div class="sub">Port Harcourt, Rivers State. Nigeria's one-year national service for graduates.</div>
+    </div>
+    <div class="item">
+      <div class="row">
+        <div><span class="title">Software Developer</span>  ·  <span class="org">First Digit Communications Ltd.</span></div>
+        <div class="meta">Sep 2024 – Present</div>
+      </div>
+      <div class="sub">Abuja, Nigeria (remote). Industrial training (SIWES) for the degree was completed here.</div>
+      <ul>
+        <li>Built and maintain the company's production systems: a learning platform, an online shop with stock and payments, and a directory of Nigerian schools.</li>
+        <li>Set up a camera security system that sends an alert when a face is recognised.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Honours and awards</h2>
+    <div class="item">
+      <div class="row">
+        <div><span class="title">Winner</span>  ·  Open Corridors: USAT with x402, Celo Agents on Open Rails</div>
+        <div class="meta">Nov 2026</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="row">
+        <div><span class="title">Best Stablecoin Adoption</span>  ·  Celo Agents at Work Hackathon</div>
+        <div class="meta">Sep 2026</div>
+      </div>
+      <p>Both for Earmark, a group payment agent: shared money can only go to the account the group locked in.</p>
+    </div>
+    <div class="item">
+      <div class="row">
+        <div><span class="title">Wave 1 and Wave 2 winner</span>  ·  Midnight Buildathon</div>
+        <div class="meta">Sep – Oct 2026</div>
+      </div>
+      <p>For Equilux, a pay-gap report workers can check without any individual salary being shown.</p>
+    </div>
+    <div class="item">
+      <div class="row">
+        <div><span class="title">Selected to pitch</span>  ·  InnovateX, Blaze by Ecobank</div>
+        <div class="meta">Oct 2026</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="row">
+        <div><span class="title">Ambassador</span>  ·  Hyperbolic (AI cloud company)</div>
+        <div class="meta">2024</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certification</h2>
+    <p><span class="title">Artificial Intelligence and Robotics</span>, SESET, FUTO, Oct 2025.</p>
+    <p><a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=dfd4f913-b1c3-457e-970e-f348093e142d"><span class="title">MATLAB Onramp</span></a>, MathWorks (MATLAB Academy), Aug 2023.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-row"><div class="skill-key">Embedded</div><div>ESP32, ESP32-CAM, Arduino, sensor interfacing (UART, I&sup2;C, ADC), motor control, circuit design (EasyEDA, Proteus)</div></div>
+      <div class="skill-row"><div class="skill-key">AI and vision</div><div>Python, TensorFlow and Keras, transfer learning, model evaluation and calibration, MediaPipe</div></div>
+      <div class="skill-row"><div class="skill-key">Software</div><div>C/C++, JavaScript and React, Flask, Firebase, MATLAB, Linux, Git</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p><span class="title">English</span>  ·  Fluent (language of instruction) &nbsp;&nbsp; <span class="title">Igbo</span>  ·  Native</p>
+  </section>
+
+  <section>
+    <h2>Referees</h2>
+    <p>Available on request.</p>
+  </section>
+</main>
+
+</body>
+</html>
